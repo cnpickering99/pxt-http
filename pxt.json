@@ -1,0 +1,12 @@
+{
+  "name": "http",
+  "version": "0.0.1",
+  "description": "Simple HTTP extension for MakeCode Arcade (browser only)",
+  "dependencies": {
+    "device": "*"
+  },
+  "files": [
+    "http.ts"
+  ],
+  "testFiles": []
+}
